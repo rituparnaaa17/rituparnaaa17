@@ -19,9 +19,7 @@
 
 ## About me
 
-- 🎓 **B.Tech in Information Technology**, SRM Institute of Science and Technology, 2024 to 2028, **CGPA 9.73/10**
-- 💼 **Former Frontend Developer Intern at Talentronaut Technologies** (Aug to Nov 2025): built 15+ reusable React components and UI modules deployed across 20+ client projects
-- 🧩 **Co-Lead, Competitive Programming** at CHiPSET Club: I organize contests and mentor peers in DSA
+- 🎓 **B.Tech in Information Technology**, SRM Institute of Science and Technology, 2024 to 2028
 - 🤖 Exploring **machine learning and generative AI**, and putting them inside real products
 - 🔁 I learn by building (and breaking things occasionally)
 
