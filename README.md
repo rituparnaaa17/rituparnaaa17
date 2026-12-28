@@ -93,13 +93,6 @@
   Vocalist and instrumentalist (guitar, piano, harmonium), with <b>20+ awards</b> in art and cultural events.
 </p>
 
-## Highlights
-
-- 🏆 **1st Prize**, Cognisance Project Design Contest, SRMIST Ramapuram (2025)
-- 🧠 **34th rank**, ICPC Chennai Multi-Provincial Contest (2025)
-- ⭐ **Infosys STEM Stars Scholar** (2024 to present)
-- 🎓 **SRMJEEE Merit Scholar** (2024 to present)
-
 <details>
 <summary>Certifications</summary>
 <br/>
