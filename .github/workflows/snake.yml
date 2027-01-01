@@ -1,4 +1,4 @@
-name: Contribution snake
+name: Profile artwork
 
 on:
   schedule:
@@ -11,10 +11,31 @@ permissions:
   contents: write
 
 jobs:
-  snake:
+  artwork:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+
+      - name: Paint both skylines from the last 52 weeks
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          gh api graphql -f login="$GITHUB_REPOSITORY_OWNER" -f query='
+            query($login: String!) {
+              user(login: $login) {
+                contributionsCollection {
+                  contributionCalendar {
+                    weeks { contributionDays { date contributionCount } }
+                  }
+                }
+              }
+            }' --jq '.data.user.contributionsCollection.contributionCalendar.weeks' |
+            node scripts/skyline.mjs
+
       - name: Draw the snake
         uses: Platane/snk/svg-only@v3
         with:
@@ -23,7 +44,7 @@ jobs:
             dist/snake-light.svg?color_snake=#3a334f&color_dots=#f0eef5,#dbd5e8,#b6acce,#9083b2,#685b8a
             dist/snake-dark.svg?color_snake=#e6dffc&color_dots=#252331,#403b53,#625979,#877aaa,#b7a8de
 
-      - name: Publish it to the output branch
+      - name: Publish the skyline and snake SVGs to the output branch
         uses: crazy-max/ghaction-github-pages@v5
         with:
           target_branch: output
