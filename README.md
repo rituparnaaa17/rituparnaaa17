@@ -17,37 +17,19 @@
   <a href="https://www.instagram.com/rituparnaaa17/">Instagram</a>
 </p>
 
-## Can you spot the bug?
+## 52 weeks, 52 keys
 
-I sing, paint, and play guitar, piano, and harmonium. One of the dots in my studio has six legs.
+I gave each white piano key a week of my GitHub activity. The busier the week, the taller the building above it.
 
-<img src="./assets/studio.svg" width="100%" alt="A moonlit studio with a guitar beside a record player, a cat asleep on the piano, and an easel. One of the little dots in the room has six legs." />
-
-<details>
-<summary>Check the guitar</summary>
-<br/>
-<p align="center">
-  <img src="./assets/guitar.svg" width="240" alt="A pick strums the guitar strings." /><br/>
-  Just a pick. I was looking for that.
-</p>
-</details>
+<img src="https://raw.githubusercontent.com/rituparnaaa17/rituparnaaa17/output/skyline-night.svg" width="100%" alt="A moonlit waterfront with 52 buildings. A light travels from the oldest week on the left to the newest on the right, lighting each building and its piano key together." />
 
 <details>
-<summary>Check the piano</summary>
+<summary>Stay for sunrise</summary>
 <br/>
-<p align="center">
-  <img src="./assets/piano.svg" width="240" alt="The piano keys light up as the notes scroll by." /><br/>
-  No bugs here. Just a song stuck in my head.
-</p>
-</details>
+<img src="https://raw.githubusercontent.com/rituparnaaa17/rituparnaaa17/output/skyline-dawn.svg" width="100%" alt="The same skyline at sunrise, with birds above the hills and a sailboat on the water." />
 
-<details>
-<summary>Check the paint palette</summary>
-<br/>
-<p align="center">
-  <img src="./assets/painting.svg" width="240" alt="A tiny spotted beetle crawls off the palette as the brush paints a landscape." /><br/>
-  <b>You found it!</b> This bug gets to stay.
-</p>
+Both scenes redraw daily, with the newest week on the right. [See how I drew them](./scripts/skyline.mjs).
+
 </details>
 
 ## Questions behind the code
@@ -89,6 +71,17 @@ I sing, paint, and play guitar, piano, and harmonium. One of the dots in my stud
 
 </details>
 
+</details>
+
+<details>
+<summary>When I close my laptop</summary>
+<br/>
+<p align="center">
+  <img src="./assets/guitar.svg" width="32%" alt="A pick strums an acoustic guitar." />
+  <img src="./assets/piano.svg" width="32%" alt="Piano keys light up as notes scroll by." />
+  <img src="./assets/painting.svg" width="32%" alt="A brush paints a landscape on an easel." />
+</p>
+<p align="center">I sing, paint, and play guitar, piano, and harmonium.</p>
 </details>
 
 <img src="./assets/string.svg" width="100%" alt="" />
